@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Beranda - Kreasi Multimedia Mahasiswa</title>
+
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+        background-color: #f4f7f6;
+
+        color: #333;
+
+        margin: 0;
+
+        padding: 0;
+      }
+
+      .header {
+        background-color: #1a237e;
+
+        color: white;
+
+        padding: 20px;
+
+        text-align: center;
+
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .header h1 {
+        margin: 0;
+
+        font-weight: 700;
+      }
+
+      .content {
+        padding: 40px;
+
+        max-width: 1000px;
+
+        margin: 30px auto;
+
+        background-color: #fff;
+
+        border-radius: 12px;
+
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+      }
+
+      .welcome-message {
+        font-size: 1.6em;
+
+        color: #00bcd4;
+
+        margin-bottom: 25px;
+
+        border-bottom: 2px solid #eee;
+
+        padding-bottom: 10px;
+      }
+
+      .project-grid {
+        display: grid;
+
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+        gap: 25px;
+
+        margin-top: 30px;
+      }
+
+      .project-link {
+        text-decoration: none;
+
+        color: inherit;
+
+        display: block;
+      }
+
+      .project-card {
+        background-color: #e3f2fd;
+
+        padding: 20px;
+
+        border-radius: 8px;
+
+        text-align: center;
+
+        transition: transform 0.3s, box-shadow 0.3s;
+
+        cursor: pointer;
+
+        height: 100%;
+
+        box-sizing: border-box;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+
+        box-shadow: 0 10px 15px rgba(0, 188, 212, 0.3);
+      }
+
+      .project-card h3 {
+        color: #1a237e;
+
+        margin-top: 10px;
+      }
+
+      .project-card p {
+        font-size: 0.9em;
+
+        color: #555;
+      }
+
+      .logout-link {
+        display: block;
+
+        text-align: center;
+
+        margin-top: 40px;
+      }
+
+      .logout-link a {
+        color: #dc3545;
+
+        text-decoration: none;
+
+        padding: 10px 20px;
+
+        border: 1px solid #dc3545;
+
+        border-radius: 6px;
+
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .logout-link a:hover {
+        background-color: #dc3545;
+
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header">
+      <h1>GALERI KREASI MULTIMEDIA MAHASISWA</h1>
+    </div>
+
+    <div class="content">
+      <p class="welcome-message">
+        Selamat datang di pusat eksplorasi karya visual, audio, dan interaktif
+        terbaik!
+      </p>
+
+      <p>
+        Jelajahi berbagai proyek inovatif dari mahasiswa departemen multimedia:
+      </p>
+
+      <div class="project-grid">
+        <a href="grafis.html" class="project-link">
+          <div class="project-card">
+            <h3>🎞️ Desain Grafis & UI/UX</h3>
+
+            <p>Kumpulan poster, identitas merek, dan prototipe aplikasi.</p>
+          </div>
+        </a>
+
+        <a href="video.html" class="project-link">
+          <div class="project-card">
+            <h3>🎬 Sinematografi & Video</h3>
+
+            <p>Film pendek, iklan layanan masyarakat, dan motion graphics.</p>
+          </div>
+        </a>
+
+        <a href="game.html" class="project-link">
+          <div class="project-card">
+            <h3>💻 Pengembangan Game</h3>
+
+            <p>Proyek game 2D dan 3D serta visualisasi interaktif.</p>
+          </div>
+        </a>
+
+        <a href="audio.html" class="project-link">
+          <div class="project-card">
+            <h3>🎙️ Produksi Audio</h3>
+
+            <p>Desain suara, musik latar, dan podcast.</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="logout-link">
+        <a href="login.html">Keluar (Logout)</a>
+      </div>
+    </div>
+  </body>
+</html>
